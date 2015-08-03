@@ -16,25 +16,25 @@ Old MIEO URL: http://unbsj.biordf.net/ontologies/mutation-impact-extraction-onto
 New MIEO URL: http://cbakerlab.unbsj.ca:8080/ontologies/mutation-impact-extraction-ontology.owl
 
 # Corpora
-Available corpora: Overview
-Demo corpus
-Easy registration form to get the full version (282 docs) corpus
+Available corpora: Overview  
+Demo corpus  
+Easy registration form to get the full version (282 docs) corpus  
 
 # Evaluation tasks
-Mutation Grounding
-Mutation Impact Extraction
-Mutation Impact Sentence Recognition
-Mutation Impact Sentence Grounding
+Mutation Grounding  
+Mutation Impact Extraction  
+Mutation Impact Sentence Recognition  
+Mutation Impact Sentence Grounding  
 
 # Ontologies and modelling
-Mutation Impact Extraction Ontology (MIEO)
-Modelling Provenance: Using Annotation Ontology (AO) v1.0
+Mutation Impact Extraction Ontology (MIEO)  
+Modelling Provenance: Using Annotation Ontology (AO) v1.0  
 Modelling example: AO + MIEO
 
 # Experiments
-Analysis and Search
+Analysis and Search  
 Comparative evaluation of mutation impact extraction systems
 
 # Utilities
-Sesame Tools
-String Aligner
+Sesame Tools  
+String Aligner  
