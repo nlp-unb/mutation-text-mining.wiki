@@ -9,9 +9,11 @@
 
 **Summary:** Our infrastructure is the first of its kind for mutation text mining. The use of RDF and OWL as the representation for corpora ensures extensibility. The infrastructure is suitable for out-of-the-box use in several important scenarios and is ready, in its current state, for initial community adoption. 
 
-Publication JBMS: [http://www.jbiomedsem.com/content/5/1/11 ] 
+Publication JBMS: [http://www.jbiomedsem.com/content/5/1/11 ]
 Presentation at Conference on Semantics in Healthcare and Life Sciences (CSHALS 2013): CSHALS2013presentation.pdf 
-Please note: The URL of the server where Mutation Impact Extraction Ontology was published has been changed recently. Thus the examples below use old server URL. Old MIEO URL: http://unbsj.biordf.net/ontologies/mutation-impact-extraction-ontology.owl New MIEO URL: http://cbakerlab.unbsj.ca:8080/ontologies/mutation-impact-extraction-ontology.owl
+Please note: The URL of the server where Mutation Impact Extraction Ontology was published has been changed recently. Thus the examples below use old server URL. 
+Old MIEO URL: http://unbsj.biordf.net/ontologies/mutation-impact-extraction-ontology.owl 
+New MIEO URL: http://cbakerlab.unbsj.ca:8080/ontologies/mutation-impact-extraction-ontology.owl
 
 # Corpora
 Available corpora: Overview
